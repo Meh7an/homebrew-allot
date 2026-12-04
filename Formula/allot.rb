@@ -1,8 +1,8 @@
 class Allot < Formula
   desc "Coordinates heavy jobs between the Claude Code sessions on one machine"
   homepage "https://github.com/meh7an/allot"
-  url "https://github.com/meh7an/allot/releases/download/v0.6.0/allot-0.6.0-aarch64-apple-darwin.tar.gz"
-  sha256 "ba46ae072cefd4407ea122a396865c020dcd494fe9604437d38d97cb4a6d02e9"
+  url "https://github.com/meh7an/allot/releases/download/v0.7.0/allot-0.7.0-aarch64-apple-darwin.tar.gz"
+  sha256 "3b50be06dd6aee227a6ced986c96a3f9294b55eb95165bfc5bc67e92c0b0c738"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
