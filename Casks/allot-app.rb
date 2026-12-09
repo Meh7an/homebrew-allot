@@ -1,6 +1,6 @@
 cask "allot-app" do
-  version "0.8.0"
-  sha256 "47d557db1400472cedf23772ebd8722a0dfaf81cd9ea46df45557af21ecdcd7b"
+  version "0.9.0"
+  sha256 "fbbde258048c08ff2bebdde5b2bfcc6f77166f0859f35ab662bd215f49ac2f44"
 
   url "https://github.com/meh7an/allot/releases/download/v#{version}/allot-#{version}-macos-app.zip"
   name "Allot"
